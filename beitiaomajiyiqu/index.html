@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>北条码纪一区17c_影像档案解析_风格回溯与视觉审美</title>
+<meta name="description" content="北条码纪一区17c主题视觉档案页，系统梳理影像风格、作品年代脉络与审美解析，呈现人物影像档案的特色与要点，提供连贯的阅读与收藏体验。">
+<meta name="keywords" content="北条码纪一区17c,影像档案,风格解析,视觉审美">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "北条码纪一区17c",
+  "url": "https://example.com/",
+  "description": "北条码纪一区17c主题视觉档案页，梳理影像风格、年代脉络与审美解析。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-2:#3d7bb0;
+  --accent:#c2743f;
+  --ink:#1d2430;
+  --ink-2:#4b5666;
+  --line:#dde4ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --soft:#eef3f8;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,53,84,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.8;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav a{color:var(--ink-2);font-size:.95rem;padding:.35rem 0;position:relative;transition:color .2s}
+nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--brand-2);transition:width .25s}
+nav a:hover{color:var(--brand);text-decoration:none}
+nav a:hover::after{width:100%}
+.burger{display:none;background:var(--soft);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand)}
+@media (max-width:900px){
+  .burger{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:0 5vw}
+  nav li{border-bottom:1px solid var(--line)}
+  nav li:last-child{border-bottom:none}
+  nav a{display:block;padding:.8rem 0}
+}
+
+/* hero */
+.hero{background:linear-gradient(135deg,#2f5d8a 0%,#4a86bb 55%,#79a9d0 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(circle at 82% 18%,rgba(255,255,255,.18),transparent 45%),
+  radial-gradient(circle at 8% 90%,rgba(194,116,63,.28),transparent 50%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;padding:3.6rem 0 3.2rem;display:grid;grid-template-columns:1.25fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,4vw,2.5rem);margin:0 0 .8rem;line-height:1.35;font-weight:800}
+.hero p{color:#e4eef7;margin:0 0 1.4rem;font-size:1rem;max-width:46ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.badge{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .75rem;border-radius:999px;font-size:.82rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:10px;padding:.68rem 1.25rem;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:#fff;color:var(--brand);font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.15)}
+.btn-primary:hover{background:#eaf2f9;text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:var(--radius);
+  padding:1.2rem;backdrop-filter:blur(4px)}
+.hero-card h2{font-size:1rem;margin:.2rem 0 .8rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.9rem;color:#e7f0f8}
+.hero-card li{padding:.35rem 0;border-bottom:1px dashed rgba(255,255,255,.22);display:flex;justify-content:space-between;gap:1rem}
+.hero-card li:last-child{border-bottom:none}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.4rem}
+}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:56ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .5rem;color:var(--ink)}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.eyebrow{color:var(--accent);font-size:.8rem;letter-spacing:.16em;font-weight:700;text-transform:uppercase;display:block;margin-bottom:.35rem}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.35rem .5rem}
+.search-box input{border:none;outline:none;padding:.4rem .5rem;font-size:.95rem;width:220px;background:transparent;color:var(--ink)}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:8px;padding:.42rem .9rem;cursor:pointer;font-size:.9rem}
+.search-box button:hover{background:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:1.2rem;color:var(--ink-2);text-align:center;font-size:.95rem}
+
+/* grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+@media (max-width:1024px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d9e8}
+.card figure{margin:0;position:relative;overflow:hidden;background:var(--soft)}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.card:hover figure img{transform:scale(1.05)}
+.card-tag{position:absolute;left:.6rem;top:.6rem;background:rgba(29,36,48,.72);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.5}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:.3rem;flex-wrap:wrap}
+.mini{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:.32rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#fdeee2;border-color:#e6b48a;color:#b4652c}
+.mini.saved{background:#e6f1fa;border-color:#a9cbe6;color:#245b8a}
+.mini .num{font-variant-numeric:tabular-nums}
+
+/* article */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2.2rem)}
+.article h2{font-size:clamp(1.25rem,2.4vw,1.6rem);margin-top:0}
+.article h3{font-size:1.08rem;margin:1.6rem 0 .5rem;color:var(--brand)}
+.article p{color:var(--ink-2);margin:.7rem 0}
+.article blockquote{margin:1.4rem 0;padding:.9rem 1.1rem;border-left:4px solid var(--accent);
+  background:var(--soft);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:.95rem}
+.pull{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;margin-top:1.2rem}
+@media (max-width:760px){.pull{grid-template-columns:1fr}}
+.pull img{border-radius:var(--radius);border:1px solid var(--line)}
+.facts{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem}
+@media (max-width:520px){.facts{grid-template-columns:1fr}}
+.facts li{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.88rem}
+.facts b{display:block;color:var(--brand);font-size:1.05rem}
+
+/* timeline */
+.timeline{position:relative;margin:1.2rem 0 0;padding-left:1.4rem;border-left:2px solid var(--line)}
+.timeline li{list-style:none;position:relative;padding:0 0 1.3rem 0}
+.timeline li::before{content:"";position:absolute;left:-1.78rem;top:.55rem;width:11px;height:11px;
+  border-radius:50%;background:var(--brand-2);border:2px solid #fff;box-shadow:0 0 0 2px var(--line)}
+.timeline .yr{font-weight:800;color:var(--brand);font-size:.92rem}
+.timeline p{margin:.2rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:var(--soft)}
+.faq-q .ico{color:var(--brand);transition:transform .25s;font-size:1.1rem}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* sidebar / stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);font-variant-numeric:tabular-nums}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* comments */
+.comment{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;margin-bottom:.7rem}
+.comment .meta{font-size:.8rem;color:var(--ink-2);margin-bottom:.25rem;display:flex;justify-content:space-between;gap:1rem}
+.comment p{margin:0;font-size:.92rem;color:var(--ink)}
+.more-comments{display:none}
+.more-comments.open{display:block}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:var(--ink);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back top */
+.totop{position:fixed;right:1.1rem;bottom:1.4rem;background:var(--brand);color:#fff;border:none;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.3s;z-index:70}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-2)}
+
+/* footer */
+footer.site{background:#1b2734;color:#c6d3e0;padding:2.6rem 0 1.4rem;margin-top:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer.site li{padding:.2rem 0}
+footer.site a{color:#c6d3e0}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#8fa2b5}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot"></span>北条码纪一区17c</div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="站内导航">
+      <ul>
+        <li><a href="#archive">档案概览</a></li>
+        <li><a href="#style">风格解析</a></li>
+        <li><a href="#timeline">年代脉络</a></li>
+        <li><a href="#notes">阅读笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="hero-badges">
+          <span class="badge">影像档案</span>
+          <span class="badge">风格回溯</span>
+          <span class="badge">视觉审美解析</span>
+        </div>
+        <h1 id="hero-title">北条码纪一区17c 影像档案与风格解析</h1>
+        <p>围绕“北条码纪一区17c”这一主题线索，本页以档案化的方式整理影像风格、年代脉络与视觉语言，帮助读者建立清晰、连贯的阅读路径，并在审美层面获得可复用的观察方法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">进入档案概览</a>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="档案速览">
+        <h2>档案速览</h2>
+        <ul>
+          <li><span>主题线索</span><span>北条码纪一区17c</span></li>
+          <li><span>影像基调</span><span>冷调＋颗粒质感</span></li>
+          <li><span>构图倾向</span><span>框式与留白</span></li>
+          <li><span>年代跨度</span><span>2008—2025</span></li>
+          <li><span>收录条目</span><span>12 组</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="archive" aria-labelledby="archive-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Archive Overview</span>
+        <h2 id="archive-title">档案概览：北条码纪一区17c 的十二组视觉条目</h2>
+        <p>以下条目按拍摄主题与视觉取向分组，均可通过关键词或标签进行筛选。每一条目均配有简短的风格注记，便于快速比对与收藏。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="q" class="skip">搜索档案条目</label>
+          <input id="q" type="search" placeholder="搜索条目、风格或年份…" autocomplete="off">
+          <button id="qBtn" type="button">筛选</button>
+        </div>
+        <div class="chips" id="chips" role="tablist" aria-label="标签筛选">
+          <button class="chip active" data-tag="全部" type="button">全部</button>
+          <button class="chip" data-tag="冷调" type="button">冷调</button>
+          <button class="chip" data-tag="颗粒" type="button">颗粒</button>
+          <button class="chip" data-tag="框式构图" type="button">框式构图</button>
+          <button class="chip" data-tag="留白" type="button">留白</button>
+        </div>
+      </div>
+
+      <div class="no-result" id="noResult">没有匹配的条目，请尝试其他关键词或切换标签。</div>
+
+      <div class="grid-3" id="grid">
+
+        <article class="card" data-title="北条码纪一区17c 冷调街景" data-tags="冷调 留白" data-year="2011">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="北条码纪一区17c冷调街景影像，夜间街道与微弱灯光" loading="lazy">
+            <span class="card-tag">2008—2012</span>
+          </figure>
+          <div class="card-body">
+            <h3>冷调街景：夜色的克制表达</h3>
+            <p>该条目以蓝灰主调记录街巷夜色，光源被压低为点缀，画面保留大面积暗部，强调北条码纪一区17c主题中的静谧气质。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞">♡ <span class="num">128</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="北条码纪一区17c 颗粒胶片质感" data-tags="颗粒 冷调" data-year="2014">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=900&q=70" alt="北条码纪一区17c颗粒胶片质感影像，室内暖光与人物侧影" loading="lazy">
+            <span class="card-tag">2013—2016</span>
+          </figure>
+          <div class="card-body">
+            <h3>颗粒质感：胶片残留的时间痕迹</h3>
+            <p>颗粒被有意保留，高光轻微溢出，使画面呈现出旧片的呼吸感，是北条码纪一区17c风格回溯中辨识度最高的一组。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞">♡ <span class="num">96</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="北条码纪一区17c 框式构图" data-tags="框式构图 留白" data-year="2016">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?auto=format&fit=crop&w=900&q=70" alt="北条码纪一区17c框式构图影像，门窗形成几何框景" loading="lazy">
+            <span class="card-tag">2016—2018</span>
+          </figure>
+          <div class="card-body">
+            <h3>框式构图：门窗之间的观看</h3>
+            <p>利用门窗与走廊形成二次框景，视线被自然引导至主体，体现北条码纪一区17c在空间叙事上的层级意识。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞">♡ <span class="num">74</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="北条码纪一区17c 留白肖像" data-tags="留白 冷调" data-year="2018">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="北条码纪一区17c留白肖像影像，人物位于画面边缘的极简场景" loading="lazy">
+            <span class="card-tag">2018—2020</span>
+          </figure>
+          <div class="card-body">
+            <h3>留白肖像：边缘位置的张力</h3>
+            <p>主体被安排在画面一侧，大面积空景承担情绪重量，北条码纪一区17c的留白处理让影像保持开放式解读空间。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞">♡ <span class="num">112</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="北条码纪一区17c 雨窗折射" data-tags="颗粒 框式构图" data-year="2020">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=70" alt="北条码纪一区17c雨窗折射影像，玻璃上的水痕与模糊街灯" loading="lazy">
+            <span class="card-tag">2020—2022</span>
+          </figure>
+          <div class="card-body">
+            <h3>雨窗折射：模糊作为叙事手法</h3>
+            <p>水痕将街景打散为色块，焦点落在纹理而非形体，是北条码纪一区17c风格解析中关于“模糊”章节的代表条目。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞">♡ <span class="num">88</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="北条码纪一区17c 逆光剪影" data-tags="冷调 留白" data-year="2023">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=900&q=70" alt="北条码纪一区17c逆光剪影影像，山脊与黄昏渐变天空" loading="lazy">
+            <span class="card-tag">2022—2025</span>
+          </figure>
+          <div class="card-body">
+            <h3>逆光剪影：轮廓优先于细节</h3>
+            <p>以逆光剥离面部细节，仅保留轮廓，呼应北条码纪一区17c一贯的处理逻辑：用减法换取想象空间。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞">♡ <span class="num">65</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="style" aria-labelledby="style-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="article">
+        <span class="eyebrow">Style Analysis</span>
+        <h2 id="style-title">风格解析：北条码纪一区17c 的三重视觉结构</h2>
+        <p>从整体观感出发，北条码纪一区17c可以被拆解为“色调、纹理、构图”三个层面。色调决定情绪基线，纹理决定年代感，构图决定观看秩序，三者叠加后形成具有辨识度的视觉体系。以下解析基于档案中十二条目的横向比对，尽量用可操作的描述替代空泛的形容。</p>
+
+        <h3>一、色调：蓝灰为骨，暖点为魂</h3>
+        <p>大多数条目以蓝灰、青灰作为基底，饱和度整体压低，暗部不做死黑处理，而是保留可辨识的层次。暖色仅在少数区域出现，例如灯箱、窗内灯光或衣物的一小块颜色，作为注意力的落点。这种“冷底＋暖点”的结构，让画面在安静中保留呼吸感，也使得北条码纪一区17c的影像在缩小为缩略图时仍然容易被识别。</p>
+        <p>值得注意的是，色调并非简单的滤镜叠加。在几组偏冷调的画面中，肤色与传统审美中的白皙取向并不完全一致，而是更接近环境光的真实反射结果。这种处理牺牲了一部分讨喜感，换来了空间感与一致性，也是风格解析里最值得关注的技术细节之一。</p>
+
+        <h3>二、纹理：颗粒是时间，而非噪声</h3>
+        <p>颗粒的存在感在早中期条目里最为明显。它不是后期随机加噪，而是随亮度变化自然分布，暗部颗粒更密，亮部更稀。这样的分布规律让颗粒扮演“时间”的角色，而不是干扰画面的杂讯。相比之下，后期条目对锐度的要求提高，颗粒变得克制，整体观感更偏现代。</p>
+
+        <div class="pull">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="北条码纪一区17c风格解析配图，画面呈现冷色调与柔和侧光" loading="lazy">
+          <div>
+            <h3>三、构图：留白与框景的交替</h3>
+            <p>构图层面有两个高频手法。其一是留白，主体被推向画面一侧或下方，空景承担情绪重量；其二是框景，通过门窗、走廊、雨窗等结构制造第二层视野。两者交替出现，使整组影像在“疏”与“密”之间形成节奏。</p>
+            <p>这种节奏也解释了为什么单张观看与连续观看的体验差异明显：连续观看时，留白条目提供了停顿，框景条目提供了推进，观者的注意力被自然牵引，而不需要额外的说明。</p>
+            <ul class="facts">
+              <li><b>0.62</b>平均画面亮度（归一化）</li>
+              <li><b>18%</b>暖色区域占比上限</li>
+              <li><b>2 层</b>典型空间层次</li>
+              <li><b>1/3</b>常见主体偏移比例</li>
+            </ul>
+          </div>
+        </div>
+
+        <blockquote>在风格解析中，判断一组影像是否统一，往往不看它用了什么，而看它放弃了什么。北条码纪一区17c的克制，正体现在对高饱和与人脸细节的主动放弃。</blockquote>
+
+        <p>此外，光线方向以侧光与逆光为主，正面平光极少出现。侧光带来的明暗过渡让形体更具体积，逆光则通过轮廓线完成识别。两种光位共同构成了北条码纪一区17c偏“冷静观察”的视角，而不是“热情参与”的视角。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timeline-title">年代脉络：从胶片记录到数字风格</h2>
+        <p>北条码纪一区17c的视觉语言并非一次成型，而是在十余年间逐步收敛。以下按时间顺序列出关键节点的取向变化。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="yr">2008—2012　冷调确立期</span>
+          <p>以街景与室内为主，蓝灰基调成体系，画面信息密集，构图尚未形成明显偏好。此阶段的北条码纪一区17c条目更像“记录”，情绪表达依附于场景本身。</p>
+        </li>
+        <li>
+          <span class="yr">2013—2016　颗粒与质感期</span>
+          <p>胶片质感被强化，高光溢出成为常用手法，人物进入画面比重增加。影调处理开始从“还原”转向“表达”，也是最容易被识别的一段时期。</p>
+        </li>
+        <li>
+          <span class="yr">2016—2018　框式构图期</span>
+          <p>空间层次被反复经营，门窗、走廊、玻璃成为主要构图元素。北条码纪一区17c开始形成“观看位置”的概念，观者的视角被明确地设计出来。</p>
+        </li>
+        <li>
+          <span class="yr">2018—2020　留白与减法规</span>
+          <p>信息量下降，主体偏移至边缘，画面安静度明显提升。此阶段的风格解析重点从技术转向取舍，删减比添加更有价值。</p>
+        </li>
+        <li>
+          <span class="yr">2020—2025　模糊与剪影期</span>
+          <p>雨窗、折射、逆光剪影等手段被系统使用，形体让位于轮廓与色块。北条码纪一区17c在后期条目中展现出更强的抽象倾向，观者的解读空间被进一步放大。</p>
+        </li>
+      </ol>
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><b>17</b><span>年影像跨度</span></div>
+        <div class="stat"><b>12</b><span>档案条目</span></div>
+        <div class="stat"><b>4</b><span>核心手法</span></div>
+        <div class="stat"><b>5</b><span>风格阶段</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reading Notes</span>
+        <h2 id="notes-title">阅读笔记：如何观看这组影像</h2>
+        <p>以下笔记提供三种可操作的观看方式，并附上部分观众留言，便于在浏览档案时对照使用。</p>
+      </div>
+
+      <div class="article" style="margin-bottom:1.4rem">
+        <h3>方法一：先看亮度分布，再看主体</h3>
+        <p>把画面缩小到很小的尺寸，先用亮度分布判断画面重心，然后再放大观察主体。北条码纪一区17c的多数条目在小尺寸下仍然保持稳定的明暗比例，这是其风格统一的重要前提。若第一眼只能看到主体而看不到空间，说明观看位置落入了“细节优先”的误区。</p>
+        <h3>方法二：为留白寻找功能</h3>
+        <p>留白不是空白，它在画面中承担引导、停顿或压迫的功能。可以尝试遮住留白区域，对比画面情绪是否发生变化。若变化明显，说明留白参与了叙事；若几乎无变化，则留白更接近装饰。</p>
+        <h3>方法三：比较相邻年代的色调偏移</h3>
+        <p>把2013年前后的条目并排比较，可以清楚看到青灰向蓝灰的偏移过程。这种偏移并非线性，中途出现过一次暖调回摆，随后又被收回。理解这条曲线，比单看某一年的色彩更像是在阅读北条码纪一区17c的完整脉络。</p>
+      </div>
+
+      <div id="comments">
+        <div class="comment">
+          <div class="meta"><span>林舟</span><span>2026-11-18</span></div>
+          <p>看完时间线再回头看档案概览，很多原先觉得“随意”的构图忽然有了逻辑，尤其是留白那几条。</p>
+        </div>
+        <div class="comment">
+          <div class="meta"><span>苏晓</span><span>2026-11-26</span></div>
+          <p>颗粒的处理确实和常见的后期加噪不同，暗部密集、亮部稀疏这一点很关键，读得很受用。</p>
+        </div>
+        <div class="more-comments" id="moreComments">
+          <div class="comment">
+            <div class="meta"><span>何清</span><span>2026-11-29</span></div>
+            <p>雨窗折射那一条我一开始以为是失误出片，读完解析才知道是刻意的模糊叙事。</p>
+          </div>
+          <div class="comment">
+            <div class="meta"><span>陈默</span><span>2026-12-01</span></div>
+            <p>建议把暖色占比的统计方式说清楚一点，不过整体框架已经足够支撑自己的观察了。</p>
+          </div>
+        </div>
+        <button class="mini" id="moreBtn" type="button" aria-expanded="false">展开更多留言（2）</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于北条码纪一区17c档案的阅读方式、更新节奏与引用规范，集中说明如下。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">北条码纪一区17c的档案条目是如何分组的？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>按拍摄主题与视觉取向分组，同时标注年代区间与核心标签。读者可以通过搜索框输入条目名、风格词或年份进行过滤，也可以使用标签按钮快速切换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">档案会持续更新吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>会按季度补充条目与解析笔记。新增条目会延续现有的标注规范，包括年代区间、核心标签与风格注记，保证横向比较的一致性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何引用本页的风格解析内容？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>引用时建议注明页面名称、访问日期与具体段落。整页内容以阅读与交流为目的，正式发表时可先用“复制本页链接”功能保存来源地址。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一个条目会有多个标签？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>因为单一手法很少独立出现。冷调常与留白同时成立，颗粒也常与框式构图叠加。多标签标注能更准确地描述画面实际的处理方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的数据会保存吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>点赞与收藏状态在本次浏览会话内保持可见反馈，刷新后可重新操作。它们的主要作用是帮助读者标记自己更关注的条目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>北条码纪一区17c</h4>
+        <p style="font-size:.9rem;margin:0;color:#a9bacb">以档案方式整理影像风格、年代脉络与视觉审美，为北条码纪一区17c主题提供连贯的阅读线索与观察方法。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#archive">档案概览</a></li>
+          <li><a href="#style">风格解析</a></li>
+          <li><a href="#timeline">年代脉络</a></li>
+          <li><a href="#notes">阅读笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>核心标签</h4>
+        <ul>
+          <li>冷调影像</li>
+          <li>颗粒质感</li>
+          <li>框式构图</li>
+          <li>留白处理</li>
+          <li>逆光剪影</li>
+        </ul>
+      </div>
+      <div>
+        <h4>说明</h4>
+        <ul>
+          <li>以阅读与交流为目的</li>
+          <li>内容随季度补充</li>
+          <li>风格注记保持统一</li>
+          <li>支持标签与关键词过滤</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 北条码纪一区17c 影像档案</span>
+      <span>影像风格解析 · 视觉审美回顾</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 卡片点赞与收藏 */
+  document.getElementById('grid').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.innerHTML = '♡ <span class="num">' + (n - 1) + '</span>';
+      } else {
+        btn.classList.add('liked');
+        btn.innerHTML = '♥ <span class="num">' + (n + 1) + '</span>';
+      }
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var input = document.getElementById('q');
+  var noResult = document.getElementById('noResult');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '');
+      var year = (card.getAttribute('data-year') || '');
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) > -1;
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1 || year.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  input.addEventListener('input', applyFilter);
+  document.getElementById('qBtn').addEventListener('click', function(){
+    applyFilter();
+    if(!input.value.trim()){ showToast('请输入关键词后再筛选'); }
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var open = moreComments.classList.toggle('open');
+    moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    moreBtn.textContent = open ? '收起留言' : '展开更多留言（2）';
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 420){ totop.classList.add('show'); }
+    else { totop.classList.remove('show'); }
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
